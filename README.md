@@ -79,7 +79,3 @@ Round 14: killed two teammates with grenades in spawn, then abandoned the match.
 This repository records toxic players in Counter-Strike 2. Submit a player if they behave badly in a match, or if they have 500+ hours and still cannot play the game.
 
 **To submit:** open an [Issue](../../issues/new) using the template above, or fork the repo and append a row to `data/players.md` in a pull request. Each submission only needs three things: the 17-digit SteamID64, the Steam profile link, and the server (**International** or **China / Perfect World**). Behaviour type, mode, map, and date are optional.
-
-**What happens next:** your entry is labelled `pending-review`, triaged within 7 days to confirm the SteamID matches the profile link and the server is stated, then merged into `data/players.md` with status `confirmed`. If the recorded player objects, the status becomes `disputed` and the entry is annotated.
-
-**Not accepted:** suspected cheating (use Valve's official channels), beginners under 500 hours, personal grudges, and any real-world identifying information.
